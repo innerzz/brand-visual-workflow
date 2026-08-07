@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large media
+*.mp4
+*.mov
+*.avi
+*.webm
+*.psd
+*.ai
+*.afdesign
+*.sketch
+*.fig
+
+# Reference library
+物料/动图/
+
+# Sensitive
+**/Eight_Sleep*
+**/Competitor_Research*
+
+# Logs
+*.log
